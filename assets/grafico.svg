@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420">
+<rect width="820" height="420" fill="#f3e7cf"/>
+<text x="36" y="48" font-family="Georgia,serif" font-size="26" fill="#4a3220">Ponte de Entregas — custo por transportadora (demo)</text>
+<text x="36" y="76" font-family="monospace" font-size="14" fill="#7a5c3d">5 remessas · custo total R$ 323.12 · origem CEP 01310-100 · 2026-12-15</text>
+<text x="36" y="140" font-family="monospace" font-size="15" fill="#4a3220">Linha Leve</text>
+<rect x="220" y="120" width="279" height="30" fill="#b3541e" stroke="#4a3220" stroke-dasharray="5 3"/>
+<text x="509" y="140" font-family="monospace" font-size="14" fill="#4a3220">R$ 82.92 · 3 remessa(s) · 4.188 kg</text>
+<text x="36" y="204" font-family="monospace" font-size="15" fill="#4a3220">Rota Nacional</text>
+<rect x="220" y="184" width="291" height="30" fill="#2e6b4f" stroke="#4a3220" stroke-dasharray="5 3"/>
+<text x="521" y="204" font-family="monospace" font-size="14" fill="#4a3220">R$ 86.20 · 1 remessa(s) · 12.000 kg</text>
+<text x="36" y="268" font-family="monospace" font-size="15" fill="#4a3220">Carga Sul</text>
+<rect x="220" y="248" width="520" height="30" fill="#31597f" stroke="#4a3220" stroke-dasharray="5 3"/>
+<text x="750" y="268" font-family="monospace" font-size="14" fill="#4a3220">R$ 154.00 · 1 remessa(s) · 30.000 kg</text>
+<text x="36" y="328" font-family="monospace" font-size="13" fill="#7a5c3d">fila: prazo mais curto primeiro · peso faturado = máx(real, cubado)</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <rect width="160" height="160" rx="18" fill="#8a6238"/>
+  <rect x="22" y="58" width="116" height="72" fill="#c69a5e" stroke="#6b4a26" stroke-width="3"/>
+  <rect x="70" y="58" width="20" height="72" fill="#e6d6aa" opacity="0.7"/>
+  <path d="M22 58 L80 30 L138 58" fill="none" stroke="#6b4a26" stroke-width="3"/>
+  <rect x="34" y="82" width="52" height="34" fill="#fdf6e0" stroke="#b39b6d"/>
+  <path d="M40 106 v-14 M46 106 v-14 M50 106 v-14 M58 106 v-14 M62 106 v-14 M70 106 v-14 M74 106 v-14" stroke="#3d2a18" stroke-width="2.4"/>
+  <circle cx="118" cy="42" r="17" fill="#fdf6e0" stroke="#31597f" stroke-width="4"/>
+  <path d="M118 42 L108 32" stroke="#b3541e" stroke-width="4" stroke-linecap="round"/>
+  <text x="80" y="150" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#f3e7cf">ARA 632</text>
+</svg>
