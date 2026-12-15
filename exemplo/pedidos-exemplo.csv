@@ -1,0 +1,4 @@
+id;destinatario;cep;cidade;uf;peso_kg;altura_cm;largura_cm;comprimento_cm;valor_declarado;prioridade;prazo_max_dias
+P-2001;Ana Fictícia;01310-100;São Paulo;SP;1,2;10;20;30;150;normal;
+P-2002;Bruno Exemplo;80010-000;Curitiba;PR;3;20;30;40;300;normal;
+P-2003;Carla Modelo;30130-010;Belo Horizonte;MG;4,5;30;40;50;420;urgente;3

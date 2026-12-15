@@ -1,0 +1,55 @@
+{
+  "data_referencia": "2026-12-15",
+  "origem_cep": "01310-100",
+  "pedidos": [
+    {
+      "altura_cm": 10,
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "comprimento_cm": 30,
+      "destinatario": "Ana Fictícia",
+      "id": "P-2001",
+      "largura_cm": 20,
+      "peso_kg": 1.2,
+      "uf": "SP",
+      "valor_declarado": 150
+    },
+    {
+      "altura_cm": 20,
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "comprimento_cm": 40,
+      "destinatario": "Bruno Exemplo",
+      "id": "P-2002",
+      "largura_cm": 30,
+      "peso_kg": 3,
+      "uf": "PR",
+      "valor_declarado": 300
+    },
+    {
+      "altura_cm": 30,
+      "cep": "30130-010",
+      "cidade": "Belo Horizonte",
+      "comprimento_cm": 50,
+      "destinatario": "Carla Modelo",
+      "id": "P-2003",
+      "largura_cm": 40,
+      "peso_kg": 4.5,
+      "prazo_max_dias": 3,
+      "prioridade": "urgente",
+      "uf": "MG",
+      "valor_declarado": 420
+    }
+  ],
+  "seguro_percentual": 1,
+  "transportadoras": [
+    {
+      "credencial": "chave-de-exemplo-9876",
+      "nome": "Linha Leve",
+      "url": "https://api.exemplo-transportadora.invalid/remessas"
+    },
+    {
+      "nome": "Rota Nacional"
+    }
+  ]
+}
